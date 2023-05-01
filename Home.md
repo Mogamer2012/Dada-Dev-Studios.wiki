@@ -1,0 +1,2 @@
+<h1>Dada Dev Studios Wiki Page</h1>
+Welcome to the Dada Dev Studios Wiki, where we discuss many different thing :trollface:! Our hiring page is a Issue page so to join our team, you have to comment your email and we will delete it and send you an email
